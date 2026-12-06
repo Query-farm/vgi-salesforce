@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "type": "module",
   "description": "Salesforce CRM as SQL in DuckDB: SOQL pushdown, Bulk API 2.0 with resumable locators, describe-typed objects and a credential-free ID toolkit.",
